@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript to Welcome</h1>
+    <button id="myBtn"> Try it</button>
+<script>
+    document.getElementById("myBtn").addEventListener("click", function() {
+    alert("Welcome to Java script");
+    });
+</script>
+      
+     <h1>JavaScript text colour change </h1>
+     <p id="myParagraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. At repudiandae ipsum in deserunt dicta, quod cupiditate rerum libero natus perspiciatis expedita id ad optio, officia, incidunt eligendi dolorum. Nihil, perspiciatis.</p>
+     <button onclick="changestyle()">Try it</button>
+<script>
+    function changestyle(){
+    const paragraphById = document.getElementById("myParagraph");
+      paragraphById.style.color = "blue";
+     
+    const paragraphsByTag = document.getElementsByTagName("p");
+      paragraphsByTag[1].style.fontSize = "24px";
+     }
+</script>  
+   
+
+     <p>click me to change color green with java script</p>
+     <p>click me to change color green with java script</p>
+     <p>click me to change color green with java script</p>
+     <p>click me to change color green with java script</p>
+     <button onclick="makeAllGreen()"> click </button>
+<script>
+   function makeAllGreen(){
+        const paragraphs = document.getElementsByTagName("p");
+
+         for (let i = 0; i < paragraphs.length; i++) {
+        paragraphs[i].style.color = "green";
+      }
+    }
+</script>
+
+     <h1>DOM List Element JavaScript</h1>
+   <li>
+    <ul>ONE Element</ul>
+    <ul>TWO Element</ul>
+    <ul>THREE Element</ul>
+    <ul>FOUR Element</ul>
+    <ul>FIVE Element</ul>
+   </li>
+
+    <p id="result"></p>
+
+<script>
+    const listItems = document.getElementsByTagName("li");
+    const totalCount = listItems.length;
+    document.getElementById("result").textContent = "Total number of list items: " + totalCount;
+</script>
+     <p class="highlight">This is the first paragraph</p>
+     <p class="highlight">This is the second paragraph</p>
+     <p class="highlight">This is the third paragraph</p>
+<script>
+    const paragraphs = document.getElementsByClassName("highlight");
+    for (let i = 0; i < paragraphs.length; i++) {
+      paragraphs[i].style.backgroundColor = "yellow";
+    }
+</script>
+
+     <h1>Four Button of JavaScript</h1>
+  <button class="action-btn">Button 1</button>
+  <button class="action-btn">Button 2</button>
+  <button class="action-btn">Button 3</button>
+  <button class="action-btn">Button 4</button>
+
+  <br><br>
+  <button id="disable-all">Disable All Buttons</button>
+
+<script>
+    const triggerButton = document.getElementById("disable-all");
+     triggerButton.addEventListener("click", function() {
+    const buttons = document.getElementsByClassName("action-btn");
+      for (let i = 0; i < buttons.length; i++) {
+        buttons[i].disabled = true;
+      }
+    });
+</script>
+
+  <h1 id="main-heading"> Heading Text</h1>
+  <button id="change-btn">Change Text</button>
+
+<script>
+    const button = document.querySelector("#change-btn");
+     button.addEventListener("click", function() {
+    const heading = document.querySelector("#main-heading");
+      heading.textContent = "The heading text changed";
+    });
+</script>
+
+      <h1>TO Change The Text Color QuerySelector</h1>
+      <p class="styled-item">First element</p>
+      <p class="styled-item">Second element</p>
+      <p class="styled-item">Third element</p>
+      <p class="styled-item">Fourth element</p>
+      <p class="styled-item">Fifth element</p>
+
+<script>
+    const items = document.querySelectorAll(".styled-item");
+      items.forEach(function(item) {
+      item.style.color = "red";
+      item.style.fontStyle = "italic";
+    });
+</script>
+</body>
+</html>
